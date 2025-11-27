@@ -24,7 +24,7 @@ jobs:
       uses: docker/build-push-action@v5
       with:
         context: ./frontend
-        file: ./frontend/Dockerfile
+        file: ./frontend/Dockerfile.frontend
         push: true
         tags: |
           ${{ secrets.DOCKER_USERNAME }}/my-frontend:latest
@@ -34,7 +34,7 @@ jobs:
       uses: docker/build-push-action@v5
       with:
         context: ./backend
-        file: ./backend/Dockerfile
+        file: ./backend/Dockerfile.backend
         push: true
         tags: |
           ${{ secrets.DOCKER_USERNAME }}/my-backend:latest
