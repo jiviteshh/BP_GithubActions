@@ -1,4 +1,4 @@
-# 💰 Budget Planner — Full-Stack DevOps Project
+# 💰 Budget Planner 
 
 > A secure, containerized full-stack Budget Planner application with CI/CD automation — built to manage monthly budgets and track expenses end to end.
 
